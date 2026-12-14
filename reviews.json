@@ -1,0 +1,1337 @@
+{
+  "meta": {
+    "version": 3,
+    "updated": "2026-12-14",
+    "demo": true,
+    "disclaimer": "Демо-дані: усі компанії, відгуки, автори й посилання вигадані.",
+    "source": {
+      "chat_id": 1000000000,
+      "topic_id": 1,
+      "export": "demo"
+    }
+  },
+  "companies": [
+    {
+      "id": "kashtan-labs",
+      "name": "Kashtan Labs",
+      "aliases": [
+        "Каштан Лабс",
+        "Kashtan"
+      ],
+      "dou": "https://example.com/dou/kashtan-labs/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "fintech"
+      ]
+    },
+    {
+      "id": "pixel-hoverla",
+      "name": "Pixel Hoverla",
+      "aliases": [
+        "Піксель Говерла"
+      ],
+      "dou": "https://example.com/dou/pixel-hoverla/reviews/",
+      "types": [
+        "outsource"
+      ],
+      "domains": []
+    },
+    {
+      "id": "bureviy-tech",
+      "name": "Bureviy Tech",
+      "aliases": [
+        "Буревій"
+      ],
+      "dou": "https://example.com/dou/bureviy-tech/reviews/",
+      "types": [
+        "outstaff"
+      ],
+      "domains": []
+    },
+    {
+      "id": "lumenbyte",
+      "name": "LumenByte",
+      "aliases": [
+        "Lumen Byte"
+      ],
+      "dou": "https://example.com/dou/lumenbyte/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "edtech"
+      ]
+    },
+    {
+      "id": "smerichka-games",
+      "name": "Smerichka Games",
+      "aliases": [
+        "Смерічка"
+      ],
+      "dou": "https://example.com/dou/smerichka-games/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "gamedev"
+      ]
+    },
+    {
+      "id": "polonyna-pay",
+      "name": "Polonyna Pay",
+      "aliases": [],
+      "dou": "https://example.com/dou/polonyna-pay/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "fintech"
+      ]
+    },
+    {
+      "id": "kovyla-data",
+      "name": "Kovyla Data",
+      "aliases": [
+        "Ковила"
+      ],
+      "dou": "https://example.com/dou/kovyla-data/reviews/",
+      "types": [
+        "outsource"
+      ],
+      "domains": []
+    },
+    {
+      "id": "fortetsia",
+      "name": "Fortetsia Defense Tech",
+      "aliases": [
+        "Fortetsia",
+        "Фортеця"
+      ],
+      "dou": null,
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "miltech"
+      ]
+    },
+    {
+      "id": "dovira-health",
+      "name": "Dovira Health",
+      "aliases": [],
+      "dou": "https://example.com/dou/dovira-health/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "healthtech"
+      ]
+    },
+    {
+      "id": "kryla-travel",
+      "name": "Kryla Travel",
+      "aliases": [
+        "Крила"
+      ],
+      "dou": "https://example.com/dou/kryla-travel/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "travel"
+      ]
+    },
+    {
+      "id": "sviy-market",
+      "name": "Sviy Market",
+      "aliases": [],
+      "dou": "https://example.com/dou/sviy-market/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "ecommerce"
+      ]
+    },
+    {
+      "id": "synytsia-soft",
+      "name": "Synytsia Soft",
+      "aliases": [
+        "Синиця"
+      ],
+      "dou": "https://example.com/dou/synytsia-soft/reviews/",
+      "types": [
+        "outsource"
+      ],
+      "domains": []
+    },
+    {
+      "id": "orbita-staff",
+      "name": "Orbita Staff",
+      "aliases": [],
+      "dou": null,
+      "types": [
+        "outstaff"
+      ],
+      "domains": []
+    },
+    {
+      "id": "hromada-digital",
+      "name": "Hromada Digital",
+      "aliases": [],
+      "dou": "https://example.com/dou/hromada-digital/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "govtech"
+      ]
+    },
+    {
+      "id": "lucky-spin",
+      "name": "Lucky Spin Studio",
+      "aliases": [
+        "LuckySpin"
+      ],
+      "dou": null,
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "igaming"
+      ]
+    },
+    {
+      "id": "vatra-ai",
+      "name": "Vatra AI",
+      "aliases": [],
+      "dou": "https://example.com/dou/vatra-ai/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "ai"
+      ]
+    },
+    {
+      "id": "kadry-it",
+      "name": "Kadry IT Agency",
+      "aliases": [
+        "Kadry IT"
+      ],
+      "dou": null,
+      "types": [
+        "recruiting"
+      ],
+      "domains": []
+    },
+    {
+      "id": "zirka-mobile",
+      "name": "Zirka Mobile",
+      "aliases": [],
+      "dou": "https://example.com/dou/zirka-mobile/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "social"
+      ]
+    },
+    {
+      "id": "dolyna-logistics",
+      "name": "Dolyna Logistics Tech",
+      "aliases": [
+        "Dolyna"
+      ],
+      "dou": null,
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "logistics"
+      ]
+    },
+    {
+      "id": "agrofield",
+      "name": "Agrofield Analytics",
+      "aliases": [],
+      "dou": "https://example.com/dou/agrofield/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "agritech",
+        "fintech"
+      ]
+    },
+    {
+      "id": "tiny-owl",
+      "name": "Tiny Owl Studio",
+      "aliases": [],
+      "dou": null,
+      "types": [
+        "outsource"
+      ],
+      "domains": []
+    },
+    {
+      "id": "prostir-retail",
+      "name": "Prostir Retail",
+      "aliases": [
+        "Простір"
+      ],
+      "dou": null,
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "retail"
+      ]
+    },
+    {
+      "id": "shchyt-security",
+      "name": "Shchyt Security",
+      "aliases": [
+        "Щит"
+      ],
+      "dou": "https://example.com/dou/shchyt-security/reviews/",
+      "types": [
+        "product"
+      ],
+      "domains": [
+        "security"
+      ]
+    },
+    {
+      "id": "nebo-systems",
+      "name": "Nebo Systems",
+      "aliases": [],
+      "dou": null,
+      "types": [],
+      "domains": []
+    }
+  ],
+  "items": [
+    {
+      "id": "1008",
+      "company_id": "smerichka-games",
+      "kind": "info",
+      "tone": null,
+      "author": "Наталія Ф.",
+      "date": "2025-05-25",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1008,
+          "text": "Вони часто беруть людей з геймджемів — якщо брали участь, обов'язково додайте в резюме."
+        }
+      ]
+    },
+    {
+      "id": "1014",
+      "company_id": "tiny-owl",
+      "kind": "interview",
+      "tone": "negative",
+      "author": "Ірина С.",
+      "date": "2025-06-16",
+      "source": "telegram",
+      "reactions": 6,
+      "parts": [
+        {
+          "tg_id": 1014,
+          "text": "Тестове на 20 годин без оплати для джуна. Ні, дякую."
+        }
+      ]
+    },
+    {
+      "id": "1019",
+      "company_id": "lumenbyte",
+      "kind": "info",
+      "tone": null,
+      "author": "Юлія Т.",
+      "date": "2025-07-10",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1019,
+          "text": "У них є літнє стажування, набір зазвичай навесні. Слідкуйте за сторінкою кар'єри."
+        }
+      ]
+    },
+    {
+      "id": "1024",
+      "company_id": "lucky-spin",
+      "kind": "interview",
+      "tone": "negative",
+      "author": "Юлія Т.",
+      "date": "2025-07-31",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1024,
+          "text": "Співбесіда з поліграфом і ще вимога не працювати в конкурентів два роки після звільнення."
+        }
+      ]
+    },
+    {
+      "id": "1028",
+      "company_id": "kashtan-labs",
+      "kind": "info",
+      "tone": null,
+      "author": "Максим П.",
+      "date": "2025-08-20",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1028,
+          "text": "Скинула скрін їхньої вакансії: там прямо вказана вилка і що беруть без комерційного досвіду."
+        },
+        {
+          "tg_id": 1029,
+          "photo": true
+        }
+      ],
+      "note": "На фото — вакансія Junior Frontend з вилкою зарплати (за словами авторки)"
+    },
+    {
+      "id": "1037",
+      "company_id": "orbita-staff",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Марта Л.",
+      "date": "2025-08-29",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1037,
+          "text": "Рекрутер дуже наполегливий, дзвонив тричі за день. Сама співбесіда нормальна."
+        }
+      ]
+    },
+    {
+      "id": "1043",
+      "company_id": "synytsia-soft",
+      "kind": "review",
+      "tone": "neutral",
+      "author": "Ірина С.",
+      "date": "2025-09-03",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1043,
+          "text": "Невелика аутсорс-студія: сайти й інтернет-магазини для клієнтів з Європи. Нормально для старту, але стелю відчуваєш швидко."
+        }
+      ]
+    },
+    {
+      "id": "1053",
+      "company_id": "pixel-hoverla",
+      "kind": "review",
+      "tone": "neutral",
+      "author": "Роман Д.",
+      "date": "2025-09-14",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1053,
+          "text": "Знайомий там тімлід, каже, що все залежить від проєкту: на одних спокійно, на інших — постійні пожежі."
+        }
+      ],
+      "secondhand": true
+    },
+    {
+      "id": "1061",
+      "company_id": "kovyla-data",
+      "kind": "info",
+      "tone": null,
+      "author": "Марта Л.",
+      "date": "2025-09-30",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1061,
+          "text": "Чув, що вони беруть стажерів на Python після внутрішнього курсу, але з умовою відпрацювати рік."
+        }
+      ],
+      "secondhand": true
+    },
+    {
+      "id": "1070",
+      "company_id": "kadry-it",
+      "kind": "info",
+      "tone": null,
+      "author": "Наталія Ф.",
+      "date": "2025-10-11",
+      "source": "telegram",
+      "reactions": 7,
+      "parts": [
+        {
+          "tg_id": 1070,
+          "text": "Агенції на кшталт Kadry IT беруть комісію з роботодавця, кандидату платити нічого не треба. Якщо просять гроші — це шахраї."
+        }
+      ]
+    },
+    {
+      "id": "1078",
+      "company_id": "bureviy-tech",
+      "kind": "interview",
+      "tone": "negative",
+      "author": "Марта Л.",
+      "date": "2025-10-17",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1078,
+          "text": "Попросили пройти поліграф ще до технічної співбесіди. Я відмовився."
+        }
+      ]
+    },
+    {
+      "id": "1087",
+      "company_id": "kryla-travel",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Наталія Ф.",
+      "date": "2025-10-28",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1087,
+          "text": "Попросили зробити тестове на React з картою й фільтрами. Відповіли через два тижні — відмова без фідбеку."
+        }
+      ]
+    },
+    {
+      "id": "1097",
+      "company_id": "kashtan-labs",
+      "kind": "interview",
+      "tone": "positive",
+      "author": "Софія Р.",
+      "date": "2025-11-05",
+      "source": "telegram",
+      "reactions": 4,
+      "parts": [
+        {
+          "tg_id": 1097,
+          "text": "Пройшов усі етапи на Junior Frontend: скринінг, лайв-кодинг на 40 хвилин (масиви, проміси, трохи React), фінальна розмова з тімлідом. Офер прийшов за два дні після фіналу. Дуже людяні інтерв'юери: підказували, коли я застряг."
+        }
+      ]
+    },
+    {
+      "id": "1106",
+      "company_id": "nebo-systems",
+      "kind": "info",
+      "tone": null,
+      "author": "Дмитро Г.",
+      "date": "2025-11-12",
+      "source": "telegram",
+      "reactions": 9,
+      "parts": [
+        {
+          "tg_id": 1106,
+          "text": "Обережно з Nebo Systems: пишуть у LinkedIn з неправдоподібно щедрими пропозиціями, а на сайті, крім лендінгу, нічого немає."
+        }
+      ]
+    },
+    {
+      "id": "1114",
+      "company_id": "smerichka-games",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Олег Ш.",
+      "date": "2025-11-19",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1114,
+          "text": "Тестове для Unity-розробника — зробити міні-гру за тиждень. Об'ємно, але цікаво. Фідбек отримала через 10 днів."
+        }
+      ]
+    },
+    {
+      "id": "1118",
+      "company_id": "sviy-market",
+      "kind": "info",
+      "tone": null,
+      "author": "Олена К.",
+      "date": "2025-11-27",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1118,
+          "text": "У них відкрита вакансія Junior PHP: беруть без комерційного досвіду, але з пет-проєктом."
+        }
+      ]
+    },
+    {
+      "id": "1127",
+      "company_id": "pixel-hoverla",
+      "kind": "info",
+      "tone": null,
+      "author": "Наталія Ф.",
+      "date": "2025-12-09",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1127,
+          "text": "У них часто відкриваються позиції під конкретного клієнта, тому процес швидкий: від першого дзвінка до оферу буває тиждень."
+        }
+      ]
+    },
+    {
+      "id": "1131",
+      "company_id": "fortetsia",
+      "kind": "info",
+      "tone": null,
+      "author": "Максим П.",
+      "date": "2025-12-18",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1131,
+          "text": "Бронювання для розробників є, але про умови питайте напряму на співбесіді."
+        }
+      ]
+    },
+    {
+      "id": "1136",
+      "company_id": "agrofield",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Андрій М.",
+      "date": "2025-12-23",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1136,
+          "text": "Брат працює там аналітиком: дані з полів, супутникові знімки, кредитування фермерів. Каже, задоволений."
+        }
+      ],
+      "secondhand": true
+    },
+    {
+      "id": "1146",
+      "company_id": "hromada-digital",
+      "kind": "interview",
+      "tone": "positive",
+      "author": "Софія Р.",
+      "date": "2026-01-09",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1146,
+          "text": "Співбесіда в дуже дружній атмосфері, без підступних питань. Тестове — реальна маленька задача з їхнього беклогу."
+        }
+      ]
+    },
+    {
+      "id": "1155",
+      "company_id": "kashtan-labs",
+      "kind": "review",
+      "tone": "neutral",
+      "author": "Дмитро Г.",
+      "date": "2026-01-15",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1155,
+          "text": "Подруга працює там дизайнеркою. Каже, що люди класні, але погодження затягуються: кожен макет проходить через трьох людей, тому задачі тягнуться довше, ніж могли б."
+        }
+      ],
+      "secondhand": true
+    },
+    {
+      "id": "1162",
+      "company_id": "bureviy-tech",
+      "kind": "info",
+      "tone": null,
+      "author": "Тарас Б.",
+      "date": "2026-01-22",
+      "source": "telegram",
+      "reactions": 5,
+      "parts": [
+        {
+          "tg_id": 1162,
+          "text": "Зверніть увагу на договір: у них ФОП і погодинна оплата, а не фіксована ставка. Лікарняні не оплачуються."
+        }
+      ]
+    },
+    {
+      "id": "1169",
+      "company_id": "prostir-retail",
+      "kind": "info",
+      "tone": null,
+      "author": "Тарас Б.",
+      "date": "2026-01-30",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1169,
+          "text": "Мережа магазинів зі своїм IT-відділом: каса, склад, мобільний застосунок лояльності. Стабільно, але без поспіху."
+        }
+      ]
+    },
+    {
+      "id": "1176",
+      "company_id": "kovyla-data",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Тарас Б.",
+      "date": "2026-02-02",
+      "source": "telegram",
+      "reactions": 3,
+      "parts": [
+        {
+          "tg_id": 1176,
+          "text": "SQL на співбесіді жорсткий: віконні функції, оптимізація запитів, плани виконання. Готуйтесь."
+        }
+      ]
+    },
+    {
+      "id": "1183",
+      "company_id": "orbita-staff",
+      "kind": "review",
+      "tone": "negative",
+      "author": "Тарас Б.",
+      "date": "2026-02-14",
+      "source": "telegram",
+      "reactions": 4,
+      "parts": [
+        {
+          "tg_id": 1183,
+          "text": "Зарплату затримували двічі, на тиждень-два. Пояснювали тим, що клієнт не заплатив вчасно."
+        }
+      ]
+    },
+    {
+      "id": "1189",
+      "company_id": "dovira-health",
+      "kind": "interview",
+      "tone": "positive",
+      "author": "Богдан Н.",
+      "date": "2026-03-03",
+      "source": "telegram",
+      "reactions": 6,
+      "parts": [
+        {
+          "tg_id": 1189,
+          "text": "Зідзвон з фаундером і технічне інтерв'ю. Без тестового — дивились мій пет-проєкт на GitHub. Взяли."
+        }
+      ]
+    },
+    {
+      "id": "1196",
+      "company_id": "smerichka-games",
+      "kind": "review",
+      "tone": "negative",
+      "author": "Катерина В.",
+      "date": "2026-03-12",
+      "source": "telegram",
+      "reactions": 5,
+      "parts": [
+        {
+          "tg_id": 1196,
+          "text": "Перед релізом великого оновлення був місяць кранчу: робота до ночі й по суботах."
+        },
+        {
+          "tg_id": 1197,
+          "text": "Компенсували премією, але здоров'я дорожче. Після релізу частина команди звільнилась."
+        }
+      ],
+      "note": "Досвід приблизно кінця 2025 року"
+    },
+    {
+      "id": "1201",
+      "company_id": "dolyna-logistics",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Олена К.",
+      "date": "2026-03-19",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1201,
+          "text": "Задачі на співбесіді — про маршрути доставки й черги. Цікаво, але треба освіжити алгоритми."
+        }
+      ]
+    },
+    {
+      "id": "1209",
+      "company_id": "kadry-it",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Олег Ш.",
+      "date": "2026-04-02",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1209,
+          "text": "Співбесіда через агенцію Kadry IT на позицію в продуктову компанію. Резюме передали швидко, але про зарплату дізналась тільки на фіналі."
+        }
+      ],
+      "note": "Кадрова агенція; компанію-замовника не названо"
+    },
+    {
+      "id": "1219",
+      "company_id": "sviy-market",
+      "kind": "review",
+      "tone": "neutral",
+      "author": "Роман Д.",
+      "date": "2026-04-14",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1219,
+          "text": "Інтернет-магазин: у високий сезон (листопад–грудень) навантаження шалене, чергування на вихідних. Решту року — спокійно."
+        }
+      ]
+    },
+    {
+      "id": "1223",
+      "company_id": "polonyna-pay",
+      "kind": "interview",
+      "tone": "positive",
+      "author": "Олена К.",
+      "date": "2026-04-26",
+      "source": "telegram",
+      "reactions": 2,
+      "parts": [
+        {
+          "tg_id": 1223,
+          "text": "Співбесіда на QA була дуже структурована: про що питатимуть, рекрутерка розписала заздалегідь. Офер на третій день."
+        }
+      ]
+    },
+    {
+      "id": "1230",
+      "company_id": "pixel-hoverla",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Катерина В.",
+      "date": "2026-05-03",
+      "source": "telegram",
+      "reactions": 2,
+      "parts": [
+        {
+          "tg_id": 1230,
+          "text": "Мені навпаки зайшло: за рік змінила два проєкти, побачила різні кодові бази й багато чого навчилась. Для джуна аутсорс — це швидкий досвід."
+        }
+      ]
+    },
+    {
+      "id": "1240",
+      "company_id": "lumenbyte",
+      "kind": "interview",
+      "tone": "positive",
+      "author": "Софія Р.",
+      "date": "2026-05-15",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1240,
+          "text": "Тестове коротке й по суті — зробити маленький компонент з тестами за 2–3 години. Потім розбір рішення разом з інженером. Дуже сподобався формат."
+        }
+      ]
+    },
+    {
+      "id": "1244",
+      "company_id": "lucky-spin",
+      "kind": "review",
+      "tone": "neutral",
+      "author": "Максим П.",
+      "date": "2026-05-21",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1244,
+          "text": "Гемблінг: зарплати вище ринку, офіс з усім, що треба. Але не всім комфортно з етичного боку — вирішуйте самі."
+        }
+      ]
+    },
+    {
+      "id": "1254",
+      "company_id": "fortetsia",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Софія Р.",
+      "date": "2026-05-29",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1254,
+          "text": "Процес займає близько місяця через перевірки безпеки. Технічна частина звичайна: C++ і трохи Python."
+        }
+      ]
+    },
+    {
+      "id": "1259",
+      "company_id": "synytsia-soft",
+      "kind": "interview",
+      "tone": "negative",
+      "author": "Андрій М.",
+      "date": "2026-06-06",
+      "source": "telegram",
+      "reactions": 10,
+      "parts": [
+        {
+          "tg_id": 1259,
+          "text": "Пропонували «оплачуване стажування» за 200 доларів на три місяці з повним робочим днем. Подякувала й пішла."
+        }
+      ]
+    },
+    {
+      "id": "1266",
+      "company_id": "kashtan-labs",
+      "kind": "info",
+      "tone": null,
+      "author": "Тарас Б.",
+      "date": "2026-06-11",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1266,
+          "text": "Якщо подаєтесь у Kashtan Labs: технічна співбесіда англійською, готуйтесь розповідати про свій проєкт хоча б на рівні B1. Рекрутери відповідають у LinkedIn швидше, ніж на пошту."
+        }
+      ]
+    },
+    {
+      "id": "1272",
+      "company_id": "kovyla-data",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Ірина С.",
+      "date": "2026-06-18",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1272,
+          "text": "Аутсорс з фокусом на дата-інженерію. Проєкти різні, але завжди є з ким порадитись: внутрішні гільдії, щомісячні тех-толки."
+        }
+      ]
+    },
+    {
+      "id": "1277",
+      "company_id": "bureviy-tech",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Андрій М.",
+      "date": "2026-06-30",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1277,
+          "text": "Інтерв'ю з ними, а потім ще два — з клієнтом. Будьте готові, що вирішує не компанія, а замовник."
+        }
+      ]
+    },
+    {
+      "id": "1283",
+      "company_id": "smerichka-games",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Богдан Н.",
+      "date": "2026-07-07",
+      "source": "telegram",
+      "reactions": 4,
+      "parts": [
+        {
+          "tg_id": 1283,
+          "text": "Мобільні ігри, офіс у Львові, гібрид. Класна атмосфера, плейтести по п'ятницях, ігрові вечори. Зарплата трохи нижча за ринок, але люди тримаються роками."
+        }
+      ]
+    },
+    {
+      "id": "1289",
+      "company_id": "kashtan-labs",
+      "kind": "interview",
+      "tone": "negative",
+      "author": "Ірина С.",
+      "date": "2026-07-19",
+      "source": "telegram",
+      "reactions": 3,
+      "parts": [
+        {
+          "tg_id": 1289,
+          "text": "Тестове на Frontend — повноцінний застосунок з авторизацією, графіками й тестами. Оцінили «на 6–8 годин», по факту пішло два вечори й вихідні. Після здачі тиша три тижні."
+        }
+      ]
+    },
+    {
+      "id": "1297",
+      "company_id": "kryla-travel",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Олег Ш.",
+      "date": "2026-07-22",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1297,
+          "text": "Сервіс для бронювання турів. Дуже дружня команда, гнучкий графік, раз на рік — тімбілдинг у Карпатах."
+        }
+      ]
+    },
+    {
+      "id": "1306",
+      "company_id": "lumenbyte",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Дмитро Г.",
+      "date": "2026-08-03",
+      "source": "telegram",
+      "reactions": 6,
+      "parts": [
+        {
+          "tg_id": 1306,
+          "text": "Працюю в LumenByte на платформі для вивчення мов. Найкращий досвід за мою коротку кар'єру. Продукт свій, тому немає гонитви за клієнтом: рішення ухвалюють на основі метрик і A/B-тестів, і кожен може запропонувати експеримент. Є культура документування: будь-яке рішення має короткий RFC, і через рік можна зрозуміти, чому зробили саме так. Зарплати десь на рівні ринку, але є бонуси за квартальні цілі. З мінусів — у компанії переважно сеньйори, і джуну перші місяці буває складно встигати."
+        }
+      ]
+    },
+    {
+      "id": "1312",
+      "company_id": "pixel-hoverla",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Богдан Н.",
+      "date": "2026-08-12",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1312,
+          "text": "Співбесіда стандартна для аутсорсу: англійська, теорія JS, задачка на алгоритми. Питали, чи готовий працювати в часовому поясі клієнта до 20:00."
+        }
+      ]
+    },
+    {
+      "id": "1322",
+      "company_id": "zirka-mobile",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Роман Д.",
+      "date": "2026-08-15",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1322,
+          "text": "Застосунок для знайомств, команда молода, процеси легкі. Хороший старт для мобільного розробника."
+        }
+      ]
+    },
+    {
+      "id": "1327",
+      "company_id": "dovira-health",
+      "kind": "review",
+      "tone": "neutral",
+      "author": "Юлія Т.",
+      "date": "2026-08-27",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1327,
+          "text": "Медичний стартап: запис до лікарів і електронні медкартки. Цікава доменна область, але багато регуляторних обмежень, і фічі виходять повільно. Команда маленька, тому від тебе чекають, що закриєш і бекенд, і трохи фронта."
+        }
+      ]
+    },
+    {
+      "id": "1332",
+      "company_id": "kashtan-labs",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Андрій М.",
+      "date": "2026-09-02",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1332,
+          "text": "Проходила співбесіду на Junior QA. Етапи: розмова з рекрутеркою, тестове (тест-кейси для екрана переказу), технічне інтерв'ю з лідом. Тестове дали на 3 дні, фідбек прийшов через тиждень — відмова, але з детальними коментарями, що покращити. Приємно, що не просто «ви нам не підходите»."
+        }
+      ]
+    },
+    {
+      "id": "1342",
+      "company_id": "polonyna-pay",
+      "kind": "review",
+      "tone": "neutral",
+      "author": "Роман Д.",
+      "date": "2026-09-09",
+      "source": "telegram",
+      "reactions": 0,
+      "parts": [
+        {
+          "tg_id": 1342,
+          "text": "Платіжний сервіс, багато легасі-коду, але потроху переписують. Безпека й комплаєнс понад усе, тому кожен реліз — це чекліст на дві сторінки."
+        }
+      ]
+    },
+    {
+      "id": "1351",
+      "company_id": "hromada-digital",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Дмитро Г.",
+      "date": "2026-09-17",
+      "source": "telegram",
+      "reactions": 8,
+      "parts": [
+        {
+          "tg_id": 1351,
+          "text": "Робимо сервіси для громад. Зарплата не найвища, але задачі зі змістом і багато свободи у виборі рішень. Команда мотивована."
+        }
+      ]
+    },
+    {
+      "id": "1355",
+      "company_id": "bureviy-tech",
+      "kind": "review",
+      "tone": "negative",
+      "author": "Олена К.",
+      "date": "2026-09-25",
+      "source": "telegram",
+      "reactions": 11,
+      "parts": [
+        {
+          "tg_id": 1355,
+          "text": "Класичний аутстаф: тебе «продають» клієнту як мідла, хоча ти джун, і далі ти сам по собі."
+        },
+        {
+          "tg_id": 1356,
+          "text": "Онбордингу немає, ментора немає, усі питання — до розробників клієнта, які на тебе не мають часу. Через пів року проєкт закрили, і мене попросили «пошукати щось самостійно, поки не буде нового клієнта»."
+        }
+      ]
+    },
+    {
+      "id": "1365",
+      "company_id": "fortetsia",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Дмитро Г.",
+      "date": "2026-10-05",
+      "source": "telegram",
+      "reactions": 8,
+      "parts": [
+        {
+          "tg_id": 1365,
+          "text": "Працюю тут понад рік. Відчуваєш, що робиш щось важливе. Перевірки під час найму довгі, але це зрозуміло. Деталей про проєкти, звісно, не буде 🙂"
+        }
+      ],
+      "anonymous": true
+    },
+    {
+      "id": "1369",
+      "company_id": "kashtan-labs",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Олена К.",
+      "date": "2026-10-14",
+      "source": "telegram",
+      "reactions": 7,
+      "parts": [
+        {
+          "tg_id": 1369,
+          "text": "Працюю в Kashtan Labs уже майже два роки, команда мобільного банкінгу. Процеси налаштовані: двотижневі спринти, нормальне планування, код-рев'ю справді читають, а не просто ставлять апрув."
+        },
+        {
+          "tg_id": 1370,
+          "text": "З мінусів — темп. Релізи щотижня, і перед великими запусками буває гаряче. Але овертайми не норма, і їх компенсують відгулами."
+        },
+        {
+          "tg_id": 1371,
+          "text": "Зарплату переглядають раз на пів року, є бюджет на навчання й англійську з викладачем. Для першої роботи після курсів дуже раджу: менторство тут не на папері."
+        }
+      ]
+    },
+    {
+      "id": "1379",
+      "company_id": "shchyt-security",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Марта Л.",
+      "date": "2026-10-21",
+      "source": "telegram",
+      "reactions": 12,
+      "parts": [
+        {
+          "tg_id": 1379,
+          "text": "Працюю тестувальником пристроїв, лабораторія просто космос 🔥 Кидаю фото робочого місця",
+          "photo": true
+        }
+      ]
+    },
+    {
+      "id": "1384",
+      "company_id": "pixel-hoverla",
+      "kind": "review",
+      "tone": "negative",
+      "author": "Юлія Т.",
+      "date": "2026-10-30",
+      "source": "telegram",
+      "reactions": 9,
+      "parts": [
+        {
+          "tg_id": 1384,
+          "text": "Відпрацював у Pixel Hoverla рік на проєкті для американського клієнта. Плюси: зарплата завжди вчасно, нормальний стек (React + Node), англомовний клієнт — англійська підтягнулася дуже. Мінуси: проєктний менеджмент на нулі. Естімейти давали за нас і обіцяли клієнту дедлайни, які фізично не встигнути. Виходило так, що команда закривала спринт ночами, а на ретро нам казали «треба краще планувати». Коли проєкт закінчився, двох людей з команди тримали на бенчі на половині ставки, поки шукали новий. Якщо йдете — питайте одразу, що буде після проєкту."
+        }
+      ]
+    },
+    {
+      "id": "1390",
+      "company_id": "vatra-ai",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Богдан Н.",
+      "date": "2026-11-03",
+      "source": "telegram",
+      "reactions": 3,
+      "parts": [
+        {
+          "tg_id": 1390,
+          "text": "Стартап з AI-асистентом для підтримки клієнтів. Темп високий, але дуже багато нового: від промпт-інжинірингу до оцінки якості моделей."
+        }
+      ]
+    },
+    {
+      "id": "f8477eb2-6ebd-411b-a9ea-ed5af0d3c0d4",
+      "company_id": "dovira-health",
+      "kind": "review",
+      "tone": "negative",
+      "author": "Катерина В.",
+      "date": "2025-08-08",
+      "source": "dou",
+      "reactions": 0,
+      "parts": [
+        {
+          "text": "Знайома пішла звідти через три місяці: обіцяли менторство, а по факту була одна людина на весь фронтенд."
+        }
+      ],
+      "secondhand": true
+    },
+    {
+      "id": "7ebd19ca-3abf-474d-be33-bcfe64be756f",
+      "company_id": "polonyna-pay",
+      "kind": "interview",
+      "tone": "negative",
+      "author": "Андрій М.",
+      "date": "2025-10-03",
+      "source": "threads",
+      "reactions": 0,
+      "parts": [
+        {
+          "text": "Чотири етапи, включно з тестом на логіку й співбесідою з CTO, а потім — «ми обрали кандидата з досвідом у фінтеху». Можна було сказати про це на першому кроці.",
+          "url": "https://example.com/threads/post-1"
+        }
+      ]
+    },
+    {
+      "id": "4bbf9bc9-1120-45cd-acaf-6c51c0a4cacc",
+      "company_id": "lumenbyte",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Максим П.",
+      "date": "2025-12-01",
+      "source": "dou",
+      "reactions": 0,
+      "parts": [
+        {
+          "text": "Після тестового отримала відмову, але з ввічливим листом. Шкода, що без конкретики, що саме не так."
+        }
+      ]
+    },
+    {
+      "id": "4a8ce5ed-49d3-49f5-806f-169286a2f898",
+      "company_id": "pixel-hoverla",
+      "kind": "interview",
+      "tone": "negative",
+      "author": "Олег Ш.",
+      "date": "2026-02-21",
+      "source": "personal",
+      "reactions": 0,
+      "parts": [
+        {
+          "text": "Пройшла три етапи, а після фіналу сказали, що позицію «заморозили». Вакансія при цьому висіла ще місяць."
+        }
+      ]
+    },
+    {
+      "id": "da2f158e-9837-448c-8fe5-e522891d2318",
+      "company_id": "kashtan-labs",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Марта Л.",
+      "date": "2026-03-28",
+      "source": "threads",
+      "reactions": 0,
+      "parts": [
+        {
+          "text": "Пів року в Kashtan Labs: офіс у центрі, але можна повністю віддалено. Найбільше подобається, що продакт пояснює, навіщо фіча, а не просто кидає таску. Мінус — багато мітингів на початку тижня.",
+          "url": "https://example.com/threads/post-2"
+        }
+      ]
+    },
+    {
+      "id": "4e968a2b-4260-40d1-8ed2-f5764d1d40ea",
+      "company_id": "bureviy-tech",
+      "kind": "review",
+      "tone": "positive",
+      "author": "Ірина С.",
+      "date": "2026-04-08",
+      "source": "threads",
+      "reactions": 0,
+      "parts": [
+        {
+          "text": "Мені пощастило з клієнтом: продуктова команда з Нідерландів, нормальні процеси й адекватні люди. Bureviy тут просто платить зарплату й не заважає 🙂",
+          "url": "https://example.com/threads/post-3"
+        }
+      ]
+    },
+    {
+      "id": "b4e5da24-4e85-40ab-a61e-462410a98c61",
+      "company_id": "vatra-ai",
+      "kind": "interview",
+      "tone": "neutral",
+      "author": "Катерина В.",
+      "date": "2026-06-24",
+      "source": "threads",
+      "reactions": 0,
+      "parts": [
+        {
+          "text": "Технічне інтерв'ю — обговорення архітектури пошуку по документах з мовною моделлю. Для джуна складно, але цікаво.",
+          "url": "https://example.com/threads/post-4"
+        }
+      ]
+    }
+  ]
+}

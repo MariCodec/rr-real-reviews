@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RR — Real Reviews · демо</title>
+    <meta name="description" content="Демо-версія RR — Real Reviews: відгуки про IT-компанії. Усі компанії, відгуки й посилання вигадані.">
+    <!-- Демо з вигаданими даними: просимо пошукові системи не індексувати сторінку -->
+    <meta name="robots" content="noindex">
+
+    <!-- Прев'ю посилання в LinkedIn, Telegram, Slack (Open Graph).
+         Адреси повні: деякі сервіси не розуміють відносних шляхів. -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://maricodec.github.io/rr-real-reviews/">
+    <meta property="og:title" content="RR — Real Reviews · демо">
+    <meta property="og:description" content="Відгуки про IT-компанії: пошук, фільтри, картка компанії, темна тема. Чистий JavaScript без фреймворків. Дані вигадані.">
+    <meta property="og:image" content="https://maricodec.github.io/rr-real-reviews/screenshots/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="628">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Іконка вкладки прямо в коді (SVG): квадрат з градієнтом і літерами RR.
+         У data-адресі символ # записується як %23 -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%235048e5'/><stop offset='1' stop-color='%238b5cf6'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='32' y='42' font-family='system-ui,sans-serif' font-size='27' font-weight='800' fill='white' text-anchor='middle'>RR</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <!-- type="module" дозволяє використовувати import/export і виконується після розбору всього HTML -->
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+<!-- Плашка демо-версії: дані вигадані, зміни живуть лише в браузері відвідувача -->
+<div class="demo-bar" id="demo-bar" role="note">
+    <span><strong>Демо-версія.</strong> Усі компанії, відгуки, автори й посилання вигадані.
+        Додані записи зберігаються лише у вашому браузері.</span>
+    <button class="link-button demo-bar__reset" type="button" id="demo-reset">Скинути демо-дані</button>
+</div>
+
+<header class="topbar">
+    <div class="topbar__inner">
+        <!-- href="#" веде на головну: адреса без компанії -->
+        <a class="brand" href="#" aria-label="RR — Real Reviews, на головну">
+            <span class="brand__mark" aria-hidden="true">RR</span>
+            <span class="brand__text">
+                <span class="brand__name">Real Reviews</span>
+                <span class="brand__stats" id="stats">Завантаження…</span>
+            </span>
+        </a>
+
+        <div class="search">
+            <svg class="search__icon" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="m13 13 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <label class="visually-hidden" for="search">Пошук</label>
+            <input class="search__input" type="search" id="search" placeholder="Пошук: компанія або слово з відгуку"
+                   autocomplete="off" spellcheck="false">
+            <kbd class="search__kbd" aria-hidden="true">/</kbd>
+        </div>
+
+        <button class="btn btn--primary topbar__add" type="button" id="add-btn" aria-label="Додати відгук">
+            <span aria-hidden="true">+</span><span class="btn__label">Додати відгук</span>
+        </button>
+    </div>
+</header>
+
+<main class="shell">
+    <aside class="sidebar" aria-label="Компанії">
+        <div class="sidebar__top">
+            <!-- Фільтри «Модель» і «Сфера»: малює app.js з даних компаній -->
+            <section class="filters" id="filters" aria-label="Фільтри компаній"></section>
+
+            <div class="list-bar">
+                <span class="list-bar__count" id="list-count"></span>
+                <div class="segmented" id="sort" role="group" aria-label="Сортування">
+                    <button type="button" data-sort="count" aria-pressed="true">К-сть</button>
+                    <button type="button" data-sort="name" aria-pressed="false">А–Я</button>
+                    <button type="button" data-sort="recent" aria-pressed="false">Нові</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Поки дані вантажаться — сірі «скелетони» замість порожнечі -->
+        <ul class="company-list" id="company-list">
+            <li class="skeleton" aria-hidden="true"></li>
+            <li class="skeleton" aria-hidden="true"></li>
+            <li class="skeleton" aria-hidden="true"></li>
+            <li class="skeleton" aria-hidden="true"></li>
+            <li class="skeleton" aria-hidden="true"></li>
+            <li class="skeleton" aria-hidden="true"></li>
+            <li class="skeleton" aria-hidden="true"></li>
+            <li class="skeleton" aria-hidden="true"></li>
+        </ul>
+    </aside>
+
+    <!-- Головна або картка вибраної компанії: малює app.js -->
+    <section class="content" id="content">
+        <div class="skeleton skeleton--hero" aria-hidden="true"></div>
+        <div class="skeleton skeleton--card" aria-hidden="true"></div>
+        <div class="skeleton skeleton--card" aria-hidden="true"></div>
+    </section>
+</main>
+
+<!-- Спливне повідомлення. role="status": програми зчитування з екрана озвучують його -->
+<p class="toast" id="status" role="status"></p>
+
+<!-- Форма додавання. <dialog> сам показується поверх сторінки й закривається клавішею Esc -->
+<dialog id="add-dialog" aria-labelledby="add-dialog-title">
+    <form class="form" id="add-form">
+        <div class="form__head">
+            <h2 id="add-dialog-title">Новий запис</h2>
+            <!-- Текст підказки підставляє app.js: він залежить від того, чи вміє браузер писати у файл -->
+            <p class="form__sub" id="form-sub"></p>
+        </div>
+
+        <label class="field">
+            <span class="field__label">Компанія</span>
+            <input name="company" list="company-options" required autocomplete="off"
+                   placeholder="Почніть вводити або впишіть нову">
+        </label>
+        <!-- Підказки для поля «Компанія»: заповнює app.js -->
+        <datalist id="company-options"></datalist>
+
+        <fieldset class="field">
+            <legend class="field__label">Тип</legend>
+            <div class="choices">
+                <label class="choice"><input type="radio" name="kind" value="review" checked> Відгук</label>
+                <label class="choice"><input type="radio" name="kind" value="interview"> Співбесіда</label>
+                <label class="choice"><input type="radio" name="kind" value="info"> Інфо</label>
+            </div>
+        </fieldset>
+
+        <!-- Для «Інфо» тону немає: app.js ховає й вимикає цей блок (вимкнені поля браузер не перевіряє) -->
+        <fieldset class="field" id="tone-fieldset">
+            <legend class="field__label">Тон</legend>
+            <div class="choices">
+                <label class="choice"><input type="radio" name="tone" value="positive" required> 👍 Позитивний</label>
+                <label class="choice"><input type="radio" name="tone" value="neutral"> 😐 Нейтральний</label>
+                <label class="choice"><input type="radio" name="tone" value="negative"> 👎 Негативний</label>
+            </div>
+        </fieldset>
+
+        <label class="field">
+            <span class="field__label">Що розповісте?</span>
+            <textarea name="text" rows="6" required aria-describedby="text-hint"
+                      placeholder="Позиція, як минали співбесіди чи робота, що сподобалось і що ні…"></textarea>
+            <span class="field__hint" id="text-hint"></span>
+        </label>
+
+        <div class="form__row">
+            <label class="field">
+                <span class="field__label">Дата</span>
+                <input name="date" type="date" required>
+            </label>
+            <label class="field">
+                <span class="field__label">Джерело</span>
+                <select name="source">
+                    <option value="threads">Threads</option>
+                    <option value="telegram">Telegram</option>
+                    <option value="dou">DOU</option>
+                    <option value="personal">Особисто</option>
+                    <option value="other">Інше</option>
+                </select>
+            </label>
+        </div>
+
+        <label class="field">
+            <span class="field__label">Посилання на оригінал <span class="field__optional">· необов'язково</span></span>
+            <input name="url" type="url" inputmode="url" autocomplete="off" placeholder="https://www.threads.com/@…/post/…">
+        </label>
+
+        <label class="check">
+            <input type="checkbox" name="secondhand">
+            <span>Автор переказує чужий досвід <span class="field__optional">(позначка «з чужих слів»)</span></span>
+        </label>
+
+        <div class="form__row">
+            <label class="field">
+                <span class="field__label">Автор <span class="field__optional">· не показується</span></span>
+                <input name="author" autocomplete="off" placeholder="Необов'язково">
+            </label>
+            <label class="field">
+                <span class="field__label">Примітка <span class="field__optional">· необов'язково</span></span>
+                <input name="note" autocomplete="off" placeholder="Актуальність, контекст…">
+            </label>
+        </div>
+
+        <!-- Помилка збереження. Спливне повідомлення внизу сторінки сховалося б за вікном форми -->
+        <p class="form__error" id="form-error" role="alert" hidden></p>
+
+        <div class="form__actions">
+            <button class="btn" type="button" id="cancel-btn">Скасувати</button>
+            <button class="btn btn--primary" type="submit" id="submit-btn">Додати</button>
+        </div>
+    </form>
+</dialog>
+
+<!-- Звичайний (не модульний) скрипт: він працює навіть тоді, коли сторінку відкрили
+     подвійним кліком з диска (file://). Модуль app.js у такому разі браузер не запускає. -->
+<script>
+    if (location.protocol === 'file:') {
+        const status = document.getElementById('status');
+        status.textContent = 'Сторінку відкрито напряму з диска, і браузер не дає їй завантажити дані. '
+            + 'Відкрийте index.html через локальний сервер (наприклад, у PhpStorm чи VS Code Live Server).';
+        status.className = 'toast toast--error';
+        document.getElementById('stats').textContent = 'Дані не завантажено';
+    }
+</script>
+
+</body>
+</html>
